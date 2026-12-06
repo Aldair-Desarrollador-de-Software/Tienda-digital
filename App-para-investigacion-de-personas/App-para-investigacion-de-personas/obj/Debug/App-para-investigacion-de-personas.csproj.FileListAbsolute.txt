@@ -1,9 +1,0 @@
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\bin\Debug\App-para-investigacion-de-personas.exe.config
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\obj\Debug\App-para-investigacion-de-personas.csprojResolveAssemblyReference.cache
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\obj\Debug\HackerStyleDomainSearch.Form1.resources
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\obj\Debug\App_para_investigacion_de_personas.Properties.Resources.resources
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\obj\Debug\App-para-investigacion-de-personas.csproj.GenerateResource.Cache
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\bin\Debug\App-para-investigacion-de-personas.exe
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\bin\Debug\App-para-investigacion-de-personas.pdb
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\obj\Debug\App-para-investigacion-de-personas.exe
-c:\users\aldair\documents\visual studio 2012\Projects\App-para-investigacion-de-personas\App-para-investigacion-de-personas\obj\Debug\App-para-investigacion-de-personas.pdb
