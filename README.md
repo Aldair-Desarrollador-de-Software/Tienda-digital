@@ -31,10 +31,6 @@ Cada **tarjeta de producto** incluye una ilustración con degradado, la categor�
 
 ### Carrito de compras
 
-<p align="center">
-  <img src="docs/img/carrito.png" width="800" alt="Carrito con productos agregados">
-</p>
-
 Al agregar un producto aparece una **notificación flotante** (*toast*) en la parte inferior con el mensaje `✓ Agregado: <producto>`, que desaparece sola a los 2.2 segundos. En el carrito cada fila permite **aumentar (+)** o **disminuir (−)** la cantidad; si llega a cero, la línea se elimina. Los totales se recalculan al instante y el botón **Pagar ahora** permanece desactivado mientras el carrito esté vacío.
 
 Si intentas agregar más unidades de las que hay en existencia, se muestra el aviso `No hay más existencias de <producto>`.
