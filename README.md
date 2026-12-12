@@ -41,10 +41,6 @@ Si intentas agregar más unidades de las que hay en existencia, se muestra el av
 
 ### Finalizar compra
 
-<p align="center">
-  <img src="docs/img/checkout.png" width="500" alt="Ventana Finalizar compra">
-</p>
-
 Al pulsar **Pagar ahora** se abre el diálogo *Finalizar compra*, que resume el número de artículos y el total (IVA incluido), y solicita:
 
 1. **Nombre completo** (mínimo 3 caracteres).
@@ -54,10 +50,6 @@ Al pulsar **Pagar ahora** se abre el diálogo *Finalizar compra*, que resume el 
 Si falta algún dato, aparece un mensaje de error en rojo debajo del formulario. Se puede confirmar con **Enter** y cancelar con **Esc**.
 
 ### Recibo con claves de descarga
-
-<p align="center">
-  <img src="docs/img/recibo.png" width="600" alt="Recibo de compra generado en un archivo de texto">
-</p>
 
 Al confirmar el pago, la aplicación descuenta el stock, vacía el carrito y genera un archivo de texto con la fecha, los datos del cliente, el método de pago, **una clave de descarga única de 16 caracteres por cada unidad comprada** y el desglose de Subtotal, IVA y Total. Después ofrece abrirlo de inmediato.
 
